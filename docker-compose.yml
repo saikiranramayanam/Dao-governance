@@ -1,0 +1,5 @@
+services:
+  dao:
+    build: .
+    container_name: dao-governance
+    command: npx hardhat test
